@@ -1,0 +1,61 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #1d1c1c;
+}
+
+header {
+    background-color: #0d6efd;
+    color: #fff; /* Alterado para branco para melhor contraste */
+    padding: 1rem;
+    text-align: center;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    padding: 0;
+    margin-top: 1rem;
+    list-style: none;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+main {
+    padding: 2rem;
+    background-color: white;
+}
+
+/* Classe geral para imagens com bordas arredondadas e bom tamanho */
+.rounded-img {
+    max-width: 100%;
+    border-radius: 12px;
+    margin-bottom: 1rem; /* Adicionado margem inferior para espaçamento */
+    height: auto; /* Garante que a proporção da imagem seja mantida */
+    display: block; /* Garante que a imagem se comporte como um bloco para centralização */
+    margin-left: auto; /* Centraliza a imagem se ela for menor que 100% de largura */
+    margin-right: auto; /* Centraliza a imagem se ela for menor que 100% de largura */
+}
+
+.destaque {
+    text-align: center;
+}
+
+h2 {
+    color: #333;
+}
+
+footer {
+    background-color: #333;
+    color: #fff;
+    padding: 1.5rem;
+    text-align: center;
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
